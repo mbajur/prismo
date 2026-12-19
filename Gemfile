@@ -98,7 +98,7 @@ gem "discard", "~> 2.0"
 
 gem "draper", "~> 4.0"
 
-gem "meta-tags", "~> 2.23"
+gem "meta-tags", "~> 2.25"
 
 gem "search_cop", "~> 1.5"
 
