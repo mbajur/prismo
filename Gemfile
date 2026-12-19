@@ -76,7 +76,7 @@ end
 
 gem "devise", "~> 5.0"
 
-gem "pagy", "~> 43.6"
+gem "pagy", "~> 43.8"
 
 gem "ruby_ui", "~> 1.6", group: :development, require: false
 
