@@ -110,7 +110,7 @@ gem "pundit", "~> 2.5"
 
 gem "marksmith", "~> 0.6.0"
 
-gem "commonmarker", "~> 2.9"
+gem "commonmarker", "~> 3.0"
 
 gem "link_thumbnailer", "~> 3.4"
 
